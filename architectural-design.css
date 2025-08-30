@@ -1,0 +1,91 @@
+/* architectural-design.css */
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #0e1015;
+  color: #e8e6e3;
+}
+
+.service-hero {
+  position: relative;
+  height: 100vh;
+  background: url("assests/card2.jpeg") center center / cover no-repeat;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  overflow: hidden;
+}
+
+.service-hero-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(135deg, rgba(16,18,24,0.7) 30%, rgba(38,33,24,0.3));
+  z-index: 1;
+}
+
+.service-hero-content {
+  position: relative;
+  z-index: 2;
+  padding: 2rem;
+}
+
+.service-hero-content h1 {
+  font-size: 3.5rem;
+  letter-spacing: 0.08em;
+  margin-bottom: 16px;
+  color: #ffe59d;
+  text-shadow: 0 4px 20px #000a;
+}
+
+.service-hero-content p {
+  font-size: 1.2rem;
+  color: #ccc7b6;
+  max-width: 700px;
+  margin: auto;
+}
+
+.section {
+  padding: 80px 20px;
+}
+
+.container {
+  max-width: 1200px;
+  margin: auto;
+}
+
+.service-detail h2 {
+  font-size: 2.4rem;
+  color: #ffe59d;
+  margin-bottom: 20px;
+}
+
+.service-detail p {
+  font-size: 1.1rem;
+  line-height: 1.8;
+  color: #dad7ce;
+}
+
+.service-highlights {
+  list-style: none;
+  margin-top: 30px;
+  padding-left: 0;
+}
+
+.service-highlights li {
+  font-size: 1rem;
+  margin-bottom: 12px;
+  display: flex;
+  align-items: center;
+  color: #d0ccbd;
+}
+
+.service-highlights i {
+  color: #ffe59d;
+  margin-right: 10px;
+}

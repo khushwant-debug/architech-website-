@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Professor ArchiTech</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;900&display=swap" rel="stylesheet">
+  <!-- Replace with animated gold icon font or SVG if you want -->
+  <script src="https://kit.fontawesome.com/your-kit.js" crossorigin="anonymous"></script>
+</head>
+<body>
+  <!-- Vertical Navigation -->
+  <nav class="side-nav" id="sidenav">
+    <div class="nav-logo">PA</div>
+    <ul>
+      <li><a href="#hero" class="active">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <div class="nav-bar">
+      <div class="gold-line"></div>
+    </div>
+  </nav>
+  <!-- Hamburger (mobile nav toggle) -->
+  <div class="hamburger" id="hamburger">
+    <span></span>
+    <span></span>
+    <span></span>
+  </div>
+
+  <!-- HERO SECTION -->
+  <section id="hero" class="full-hero">
+  <div class="hero-video">
+    <video autoplay muted loop playsinline>
+      <source src="assests\hero-video.mp4" type="video/mp4" />
+    </video>
+  </div>
+  <div class="hero-overlay"></div>
+  <div class="hero-content">
+    <h1>Professor <span>ArchiTech</span></h1>
+    <div class="gold-divider"></div>
+    <p>
+      Designing iconic spaces with timeless elegance and cutting-edge innovation.<br>
+      <span class="em">Elevate your vision.</span>
+    </p>
+    <a href="#projects" class="hero-btn">
+      <span>Explore Portfolio</span>
+      <i class="fas fa-arrow-right"></i>
+    </a>
+  </div>
+  <span class="scroll-down"></span>
+</section>
+
+
+  <!-- ABOUT -->
+  <section id="about" class="section fade-in-up">
+    <div class="container about-flex">
+      <div class="about-img-container">
+        <img src="assests/main project.jpeg" alt="Our Team" class="about-img"/>
+      </div>
+      <div class="about-text">
+        <h2>Vision Meets Precision</h2>
+        <div class="gold-divider"></div>
+        <p>
+          At <strong>Professor ArchiTech</strong> we synthesize sustainable forms, sculptural beauty, and advanced engineering. Our internationally acclaimed team crafts landmark residences, public spaces, and commercial icons for tomorrow’s world.
+        </p>
+        <a href="#contact" class="more-link">Let's Collaborate <i class="fas fa-arrow-right"></i></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section id="services" class="section fade-in-up">
+    <div class="container">
+      <h2 class="center">Specialized Services</h2>
+      <div class="gold-divider center"></div>
+      <div class="service-grid">
+        <div class="service-card service-1">
+          <div class="service-icon"><i class="fas fa-city"></i></div>
+          <h3>Urban Masterplanning</h3>
+          <p>Future-ready, award-winning city concepts and developments.</p>
+        </div>
+        <div class="service-card service-2">
+          <div class="service-icon"><i class="fas fa-drafting-compass"></i></div>
+          <h3>Architectural Design</h3>
+          <p>Signature landmarks blending aesthetic ambition with technical depth.</p>
+        </div>
+        <div class="service-card service-3">
+          <div class="service-icon"><i class="fas fa-couch"></i></div>
+          <h3>Luxury Interiors</h3>
+          <p>Bespoke interiors, crafted furniture, curated art, immersive form.</p>
+        </div>
+        <div class="service-card service-4">
+          <div class="service-icon"><i class="fas fa-hard-hat"></i></div>
+          <h3>Project Leadership</h3>
+          <p>Flawless management, sustainability, and curated partnerships.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects" class="section fade-in-up">
+    <div class="container">
+      <h2 class="center">Recent Projects</h2>
+      <div class="gold-divider center"></div>
+      <div class="projects-grid">
+        <div class="project project-1">
+          <div class="project-image" style="background-image:url('assests/dubai-img.webp')"></div>
+          <div class="project-info">
+            <h4>Sky Tower<br><span>Dubai</span></h4>
+            <p>Pioneering glass-and-gold skyline residences, LEED Platinum.</p>
+          </div>
+        </div>
+        <div class="project project-2">
+          <div class="project-image" style="background-image:url('assests/project2.jpg')"></div>
+          <div class="project-info">
+            <h4>Lake Residence<br><span>Zürich</span></h4>
+            <p>Breathtaking lakeside villa, sustainable concrete, Italian marble.</p>
+          </div>
+        </div>
+        <div class="project project-3">
+          <div class="project-image" style="background-image:url('assests/project3.jpg')"></div>
+          <div class="project-info">
+            <h4>Urban Green<br><span>Singapore</span></h4>
+            <p>Biophilic campus with sky gardens and flowing communal spaces.</p>
+          </div>
+        </div>
+        <div class="project project-4">
+          <div class="project-image" style="background-image:url('assests/project4.webp')"></div>
+          <div class="project-info">
+            <h4>Museum Pavilion<br><span>London</span></h4>
+            <p>Minimal glass structure for immersive art & digital installations.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="section fade-in-up">
+    <div class="container">
+      <h2 class="center">Let's Connect</h2>
+      <div class="gold-divider center"></div>
+      <form class="pro-form">
+        <div class="input-row">
+          <input type="text" placeholder="Name" required>
+          <input type="email" placeholder="Email" required>
+        </div>
+        <textarea rows="5" placeholder="Your Message" required></textarea>
+        <button type="submit" class="hero-btn">Send Inquiry</button>
+      </form>
+      <div class="social-icons-contact">
+        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+        <a href="#"><i class="fab fa-instagram"></i></a>
+        <a href="#"><i class="fab fa-behance"></i></a>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Professor ArchiTech. Designed by Visionary Minds.</p>
+  </footer>
+
+ <script src="professor-architech.js"></script>
+
+</body>
+</html>
